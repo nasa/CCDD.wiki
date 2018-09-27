@@ -1,1 +1,1 @@
-[CCDD Javadoc](https://github.com/nasa/CCDD/blob/master/Javadoc/index.html){:target="_blank"}
+[CCDD Javadoc](https://rawgit.com/nasa/CCDD/blob/master/Javadoc/index.html)
