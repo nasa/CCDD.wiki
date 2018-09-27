@@ -1,1 +1,1 @@
-[CCDD Javadoc](https://rawgit.com/nasa/CCDD/blob/master/Javadoc/index.html)
+[CCDD Javadoc](https:/htmlpreview.github.com/nasa/CCDD/blob/master/Javadoc/index.html)
