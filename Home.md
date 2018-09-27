@@ -2,4 +2,4 @@
 
 [CCDD Tutorial](https://github.com/nasa/CCDD/blob/master/CCDD_Tutorial.pdf)
 
-[CCDD Javadoc](http://htmlpreview.github.com/?https://github.com/nasa/CCDD/blob/master/Javadoc/index.html)
+[CCDD API](http://htmlpreview.github.com/?https://github.com/nasa/CCDD/blob/master/Javadoc/index.html)
