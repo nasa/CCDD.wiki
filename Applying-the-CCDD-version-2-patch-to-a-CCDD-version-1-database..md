@@ -31,3 +31,5 @@ And your 'Structure: Cmd Arg x' table type would look like
 When you attempt to open a CCDDv1 database in CCDDv2 you will be asked to apply a patch to the database. If you select no it will stop trying to open the database. If you select yes it will backup the database before making any changes so that if something goes wrong no data is lost. 
 
 Another important note is that the JSON import/export functionality has been greatly changed in CCDDv2. You now have more options in regards to how and what you import/export including the ability to import/export entire databases by JSON. This allows you to easily track changes made to the database and can easily be uploaded to a git repo for version control of a database. This new functionality is detailed in the users guide for CCDDv2.
+
+It is also important to note that if you decide to upgrade to version 2 you will have to make a few modifications to the scripts that are used alongside your database. If the script was looking for command argument data in the 'Command' tables than it will have to be changed so that it now looks in the correct 'Structure: Cmd Arg x' table.
