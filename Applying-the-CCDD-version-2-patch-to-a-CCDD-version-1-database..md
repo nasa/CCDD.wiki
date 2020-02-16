@@ -26,7 +26,7 @@ Than your new 'Command' table type would look like
 ![image](https://user-images.githubusercontent.com/35711309/74609647-a8399180-50b1-11ea-9352-9265c2c917ea.png)
 
 And your 'Structure: Cmd Arg x' table type would look like
-![image](https://user-images.githubusercontent.com/35711309/74550717-712f7880-4f17-11ea-864b-ac8e9b55ba1f.png)
+![image](https://user-images.githubusercontent.com/35711309/74608642-92739e80-50a8-11ea-9a6b-8dea868c0765.png)
 
 When you attempt to open a CCDDv1 database in CCDDv2 you will be asked to apply a patch to the database. If you select no it will stop trying to open the database. If you select yes it will backup the database before making any changes so that if something goes wrong no data is lost. 
 
