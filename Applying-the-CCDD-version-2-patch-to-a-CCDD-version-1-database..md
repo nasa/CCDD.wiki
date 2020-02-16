@@ -23,7 +23,7 @@ So if your 'Command' table type instead looked like the following
 ![image](https://user-images.githubusercontent.com/35711309/74609603-25183b80-50b1-11ea-99a6-9ce739afa33a.png)
 
 Than your new 'Command' table type would look like 
-![image](https://user-images.githubusercontent.com/35711309/74550608-47765180-4f17-11ea-9cc5-8d6ace7a3abc.png)
+![image](https://user-images.githubusercontent.com/35711309/74609647-a8399180-50b1-11ea-9352-9265c2c917ea.png)
 
 And your 'Structure: Cmd Arg x' table type would look like
 ![image](https://user-images.githubusercontent.com/35711309/74550717-712f7880-4f17-11ea-864b-ac8e9b55ba1f.png)
