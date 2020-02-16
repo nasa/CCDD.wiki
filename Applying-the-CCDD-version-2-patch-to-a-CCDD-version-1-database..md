@@ -4,7 +4,7 @@ The CCDD-2 branch represents version 2 of the CCDD tool. How is version 2 differ
 ![image](https://user-images.githubusercontent.com/35711309/74608562-bb476400-50a7-11ea-9557-00a7b3f1b270.png)
 
 'Structure: Cmd Arg x' table type
-![image](https://user-images.githubusercontent.com/35711309/74550717-712f7880-4f17-11ea-864b-ac8e9b55ba1f.png)
+![image](https://user-images.githubusercontent.com/35711309/74608642-92739e80-50a8-11ea-9a6b-8dea868c0765.png)
 
 If you CCDDv1 database has extra columns in the 'Command' table type that you would like to preserve during the patch than you will need to move them to a location before the command argument columns. If they are before the command argument columns they will be added to the new 'Command' table type. If they are after the command argument columns they will be added to the new 'Structure: Cmd Arg x' table type. I have included examples of this behavior below.
 
