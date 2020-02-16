@@ -1,7 +1,7 @@
 The CCDD-2 branch represents version 2 of the CCDD tool. How is version 2 different from version 1? In version 2 you will no longer have command arguments within the 'Command' table type instances. Instead there will be a column in the 'Command' table type instances for each individual command that stores the path to a 'Structure: Cmd Arg x' table type instance. This instance will contain all of the information for each argument of the command. An example of the new 'Command' table type with its default columns is shown below along with an example of the new 'Structure: Cmd Arg x' table type.
 
 'Command' table type
-![image](https://user-images.githubusercontent.com/35711309/74547040-18f57800-4f11-11ea-9120-9982c26ceb83.png)
+![image](https://user-images.githubusercontent.com/35711309/74608562-bb476400-50a7-11ea-9557-00a7b3f1b270.png)
 
 'Structure: Cmd Arg x' table type
 ![image](https://user-images.githubusercontent.com/35711309/74550717-712f7880-4f17-11ea-864b-ac8e9b55ba1f.png)
