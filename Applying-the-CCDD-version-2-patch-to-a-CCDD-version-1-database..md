@@ -15,7 +15,7 @@ Than your new 'Command' table type would look like
 ![image](https://user-images.githubusercontent.com/35711309/74608562-bb476400-50a7-11ea-9557-00a7b3f1b270.png)
 
 And your 'Structure: Cmd Arg x' table type would look like
-![image](https://user-images.githubusercontent.com/35711309/74550067-590b2980-4f16-11ea-8138-daf3b4a6593a.png)
+![image](https://user-images.githubusercontent.com/35711309/74608787-bc799080-50a9-11ea-8250-ae66f1766a1e.png)
 
 This was most likely not what was intended as each argument would not have a 'Cmd CUI', 'OSMF CUIs' and a 'MSID' so they should go in the 'Command' table type and not the 'Structure: Cmd Arg x' table type.
 
